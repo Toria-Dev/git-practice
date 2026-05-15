@@ -1,0 +1,5 @@
+Git was created by Linus Torvalds in 2005
+A commit is a snapshot of your code
+I wonder what Linus was thinking when he created this 
+Trying this again
+I hope the meeting is shorter than intended
